@@ -1,0 +1,1 @@
+{ "name": "oriel-marrow-architects-sample", "private": true, "type": "module", "scripts": { "start": "node server.mjs" } }
