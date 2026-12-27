@@ -45,7 +45,7 @@ export function footer() {
         <div><p class="footer__h">Studio</p><ul class="footer__list"><li><a href="mailto:${site.email}">${site.email}</a></li><li>${site.phone}</li><li>${site.hours}</li></ul></div>
         <div><p class="footer__h">Explore</p><ul class="footer__list">${site.nav.map((n) => html`<li><a href="${n.href}">${n.label}</a></li>`)}</ul></div>
       </div>
-      <div class="footer__legal"><p>${site.sampleNotice}</p><p>© ${new Date().getFullYear()} ${site.name} ${site.descriptor} (sample).</p></div>
+      <div class="footer__legal"><p>${site.sampleNotice}</p><p>© ${new Date().getFullYear()} ${site.name} ${site.descriptor} (sample). <a href="credits.html">Photo credits</a></p></div>
     </div>
   </footer>`;
 }

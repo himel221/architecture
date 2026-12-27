@@ -1,4 +1,4 @@
-/** Raw sample project records. Fictional. `art` drives the generated illustration. */
+/** Raw sample project records. Fictional. `art` names the photo in assets/photos. */
 export const rawProjects = [
   {
     slug: 'courtyard-house',
@@ -11,8 +11,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Architecture', 'Landscape integration', 'Interiors'],
     featured: true,
-    art: { kind: 'court', tone: 'dusk', seed: 11 },
-    alt: 'Generated elevation drawing of a two-wing house around a sunlit courtyard with a single tree.',
+    art: 'courtyard-house',
+    alt: 'A dark timber-clad house cantilevered over a sloping lawn.',
     summary: 'Two timber-lined wings fold around a sheltered court that tempers wind, heat and noise.',
     narrative: ['The brief asked for a family home that could be open in summer and enclosed in winter without feeling like two different houses.'],
     moves: [
@@ -32,8 +32,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Architecture', 'Interiors', 'Public realm'],
     featured: true,
-    art: { kind: 'pavilion', tone: 'mist', seed: 23 },
-    alt: 'Generated elevation drawing of a long glazed library beneath a thin cantilevered roof slab.',
+    art: 'harbour-library',
+    alt: 'A circular reading room lined with bookshelves under a domed ceiling with a skylight.',
     summary: 'A slender roof plate shelters a continuous public reading hall opening onto the quay.',
     narrative: ['Libraries now host far more than books.'],
     moves: [
@@ -53,8 +53,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Architecture', 'Masterplan', 'Landscape'],
     featured: true,
-    art: { kind: 'terraces', tone: 'sage', seed: 37 },
-    alt: 'Generated elevation drawing of stepped terraced housing with planted roof edges.',
+    art: 'terrace-row',
+    alt: 'Apartment blocks with glazed balconies beside a planted footpath.',
     summary: 'Stepped homes share a planted spine, giving each household outdoor space and privacy.',
     narrative: ['On a tight brownfield strip, we stepped the section so every home receives a private terrace while the roofs form a shared, planted landscape for the street.'],
     moves: [
@@ -74,8 +74,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Adaptive reuse', 'Architecture', 'Public realm'],
     featured: false,
-    art: { kind: 'arcade', tone: 'clay', seed: 41 },
-    alt: 'Generated elevation drawing of a long masonry wall with a row of tall arches and a low sun.',
+    art: 'arcade-market-hall',
+    alt: 'A covered market aisle with timber stalls under a glazed roof.',
     summary: 'A decommissioned car park becomes a daytime market and evening gathering place.',
     narrative: ['The existing concrete frame was sound and generous in height.'],
     moves: [
@@ -95,8 +95,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Adaptive reuse', 'Interiors', 'Sustainability'],
     featured: false,
-    art: { kind: 'saw', tone: 'mist', seed: 53 },
-    alt: 'Generated elevation drawing of a low factory building with a sawtooth roof and glazed north faces.',
+    art: 'foundry-works',
+    alt: 'A workplace interior with a long glazed wall throwing sunlight across a timber floor.',
     summary: 'A sawtooth-roofed foundry is repaired and reborn as a daylit workplace.',
     narrative: ['The sawtooth roof was the building’s best feature.'],
     moves: [
@@ -116,8 +116,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Architecture', 'Facade', 'Public realm'],
     featured: false,
-    art: { kind: 'tower', tone: 'night', seed: 61 },
-    alt: 'Generated elevation drawing of a cluster of slender towers with vertical fins against a dark sky.',
+    art: 'ridgeline-tower',
+    alt: 'Two slender dark-framed buildings seen from below against a clear sky.',
     summary: 'A cluster of slender volumes frees the ground for a public garden and arcade.',
     narrative: ['Rather than one bulky block, we split the floor area into three slim volumes of different heights, preserving light and views and keeping a generous open ground plane.'],
     moves: [
@@ -137,8 +137,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Architecture', 'Interiors', 'Landscape'],
     featured: false,
-    art: { kind: 'pavilion', tone: 'clay', seed: 71 },
-    alt: 'Generated elevation drawing of a low coastal pavilion with a deep overhanging roof and glazed wall.',
+    art: 'salt-pavilion',
+    alt: 'A low curved glass pavilion raised on slender columns under a wide sky.',
     summary: 'A low shoreline pavilion blurs inside and outside under one generous roof.',
     narrative: ['The pavilion hosts dining, a lounge and a spa on one level, with sliding glass walls that open entirely in fair weather.'],
     moves: [
@@ -158,8 +158,8 @@ export const rawProjects = [
     status: 'Sample project',
     scope: ['Architecture', 'Interiors', 'Landscape'],
     featured: false,
-    art: { kind: 'court', tone: 'sage', seed: 83 },
-    alt: 'Generated elevation drawing of two school wings flanking a daylit central court.',
+    art: 'kiln-court-school',
+    alt: 'A bright room with round tables, clerestory windows and timber frames.',
     summary: 'Classrooms gather around a daylit court that doubles as the school’s social centre.',
     narrative: ['The plan is deliberately legible: younger children’s rooms on the ground, older years above, all looking inward to the court and outward to playing fields.'],
     moves: [

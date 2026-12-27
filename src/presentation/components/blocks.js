@@ -1,13 +1,13 @@
 /** Reusable presentational blocks shared by several pages. */
 import { html } from '../html.js';
-import { artwork } from './artwork.js';
+import { photo } from './photo.js';
 
 export const sheetNo = (project, all) => `P-${String(all.findIndex((p) => p.slug === project.slug) + 1).padStart(2, '0')}`;
 
 export function projectCard(p, no, { size = 'md', loading } = {}) {
   return html`<article class="card card--${size}" data-reveal>
     <a class="card__link" href="project.html?slug=${encodeURIComponent(p.slug)}">
-      <figure class="card__fig">${artwork(p.art, p.alt)}<span class="card__no" aria-hidden="true">${no}</span></figure>
+      <figure class="card__fig">${photo(p.art, p.alt)}<span class="card__no" aria-hidden="true">${no}</span></figure>
       <div class="card__body">
         <p class="card__prov">${p.provocation}</p>
         <h3 class="card__title">${p.title}</h3>
@@ -17,9 +17,9 @@ export function projectCard(p, no, { size = 'md', loading } = {}) {
   </article>`;
 }
 
-/** Illustration in a figure. `variant`: wide | thumb | side. */
+/** Photo in a figure. `variant`: wide | thumb | side. */
 export function picture(art, alt, variant = 'wide') {
-  return html`<figure class="pic pic--${variant}" data-reveal>${artwork(art, alt, { decorative: !alt })}</figure>`;
+  return html`<figure class="pic pic--${variant}" data-reveal>${photo(art, alt)}</figure>`;
 }
 
 export function sectionHead({ label, title, intro, id }) {

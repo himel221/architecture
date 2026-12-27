@@ -4,7 +4,7 @@ export const site = Object.freeze({
   descriptor: 'Architects',
   tagline: 'Architecture that holds its place.',
   sampleNotice:
-    'Sample website. All content is fictional.',
+    'Sample website. All content is fictional; photographs are stock images, not the studio’s work.',
   email: 'studio@example.com',
   phone: '+00 000 000 0000',
   address: ['Studio address placeholder', '1 Example Street', 'Sample City'],

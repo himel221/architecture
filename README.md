@@ -1,6 +1,6 @@
 # Oriel Marrow Architects — sample website
 
-A fictional architecture-studio site. All firm, project, people and figure content is invented sample content; illustrations are procedurally generated SVG drawings.
+A fictional architecture-studio site. All firm, project, people and figure content is invented sample content; photographs are freely licensed stock images from Wikimedia Commons (see credits.html), not work by the fictional studio.
 
 ## Run
     node server.mjs        # http://localhost:5173  (PORT=8080 node server.mjs to change)

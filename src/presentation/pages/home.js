@@ -1,6 +1,6 @@
 import { html } from '../html.js';
 import { app } from '../../composition.js';
-import { artwork } from '../components/artwork.js';
+import { photo } from '../components/photo.js';
 import { projectCard, sectionHead, ctaBand, sheetNo, picture } from '../components/blocks.js';
 import { approach, expertise, process, figures, materials, quote, visuals } from '../../data/content/practice.js';
 import { site } from '../../data/content/site.js';
@@ -23,10 +23,10 @@ export function render() {
           <a class="btn btn--ghost" href="contact.html">Start a project</a>
         </div>
       </div>
-      <figure class="plate" aria-label="Featured illustration">
-        <div class="plate__art">${artwork(hero.art, hero.alt)}<span class="plate__cut" aria-hidden="true"><i>A</i></span></div>
+      <figure class="plate" aria-label="Featured photograph">
+        <div class="plate__art">${photo(hero.art, hero.alt)}<span class="plate__cut" aria-hidden="true"><i>A</i></span></div>
         <figcaption class="plate__title">
-          <span>Plate 01</span><span>${hero.title}, elevation</span><span>Sample illustration</span>
+          <span>Plate 01</span><span>${hero.title}</span><span>Stock photograph</span>
         </figcaption>
       </figure>
     </div>

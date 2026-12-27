@@ -100,21 +100,21 @@ export const quote = {
   by: 'Sample client, Courtyard House',
 };
 
-/** Illustration recipes for pages beyond the project cards (generated drawings, see artwork.js). */
+/** Photography for pages beyond the project cards (names of files in assets/photos). */
 export const visuals = {
-  studio: { art: { kind: 'court', tone: 'sage', seed: 5 }, alt: 'Illustration of two timber wings around a planted courtyard.' },
-  contact: { art: { kind: 'pavilion', tone: 'mist', seed: 9 }, alt: 'Illustration of a glazed pavilion under a thin roof plate.' },
+  studio: { art: 'studio', alt: 'A timber workbench with an open drawer of rolled drawings.' },
+  contact: { art: 'contact', alt: 'A sitting room with cane chairs around a timber table.' },
   approach: {
-    place: { art: { kind: 'terraces', tone: 'sage', seed: 14 }, alt: 'Illustration of stepped terraces following a sloping site.' },
-    material: { art: { kind: 'saw', tone: 'clay', seed: 27 }, alt: 'Illustration of a sawtooth-roofed building in a restrained palette.' },
-    time: { art: { kind: 'arcade', tone: 'dusk', seed: 33 }, alt: 'Illustration of a long arcade built to last.' },
+    place: { art: 'approach-place', alt: 'An earth-walled courtyard building in a mountain valley.' },
+    material: { art: 'approach-material', alt: 'A hall with an exposed timber roof structure and high windows.' },
+    time: { art: 'approach-time', alt: 'A long stone arcade around a paved courtyard.' },
   },
   expertise: {
-    architecture: { kind: 'tower', tone: 'dusk', seed: 41 },
-    interiors: { kind: 'pavilion', tone: 'clay', seed: 52 },
-    masterplanning: { kind: 'terraces', tone: 'mist', seed: 63 },
-    reuse: { kind: 'saw', tone: 'mist', seed: 74 },
-    performance: { kind: 'court', tone: 'sage', seed: 85 },
-    delivery: { kind: 'arcade', tone: 'night', seed: 96 },
+    architecture: 'exp-architecture',
+    interiors: 'exp-interiors',
+    masterplanning: 'exp-masterplanning',
+    reuse: 'exp-reuse',
+    performance: 'exp-performance',
+    delivery: 'exp-delivery',
   },
 };

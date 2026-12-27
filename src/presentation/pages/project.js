@@ -1,6 +1,6 @@
 import { html } from '../html.js';
 import { app } from '../../composition.js';
-import { artwork } from '../components/artwork.js';
+import { photo } from '../components/photo.js';
 import { projectCard, ctaBand, sheetNo } from '../components/blocks.js';
 import { getParam } from '../../infrastructure/browser/query.js';
 
@@ -28,7 +28,7 @@ export function render() {
         <h1 class="h1">${p.title}</h1>
         <p class="proj-hero__prov">${p.provocation}</p>
       </div>
-      <figure class="proj-hero__fig">${artwork(p.art, p.alt)}<figcaption class="fine container">Sample illustration.</figcaption></figure>
+      <figure class="proj-hero__fig">${photo(p.art, p.alt)}<figcaption class="fine container">Stock photograph, not a studio project.</figcaption></figure>
     </header>
 
     <div class="container proj-body">
