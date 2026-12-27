@@ -12,7 +12,7 @@ export const rawProjects = [
     scope: ['Architecture', 'Landscape integration', 'Interiors'],
     featured: true,
     art: 'courtyard-house',
-    alt: 'A dark timber-clad house cantilevered over a sloping lawn.',
+    alt: 'A living room with a timber-beamed ceiling, brick fireplace and grand piano.',
     summary: 'Two timber-lined wings fold around a sheltered court that tempers wind, heat and noise.',
     narrative: ['The brief asked for a family home that could be open in summer and enclosed in winter without feeling like two different houses.'],
     moves: [
@@ -54,7 +54,7 @@ export const rawProjects = [
     scope: ['Architecture', 'Masterplan', 'Landscape'],
     featured: true,
     art: 'terrace-row',
-    alt: 'Apartment blocks with glazed balconies beside a planted footpath.',
+    alt: 'A bright living room with a blue sofa and herringbone timber floor.',
     summary: 'Stepped homes share a planted spine, giving each household outdoor space and privacy.',
     narrative: ['On a tight brownfield strip, we stepped the section so every home receives a private terrace while the roofs form a shared, planted landscape for the street.'],
     moves: [
@@ -117,7 +117,7 @@ export const rawProjects = [
     scope: ['Architecture', 'Facade', 'Public realm'],
     featured: false,
     art: 'ridgeline-tower',
-    alt: 'Two slender dark-framed buildings seen from below against a clear sky.',
+    alt: 'A wide glazed living space with a stone wall and city views.',
     summary: 'A cluster of slender volumes frees the ground for a public garden and arcade.',
     narrative: ['Rather than one bulky block, we split the floor area into three slim volumes of different heights, preserving light and views and keeping a generous open ground plane.'],
     moves: [
@@ -138,7 +138,7 @@ export const rawProjects = [
     scope: ['Architecture', 'Interiors', 'Landscape'],
     featured: false,
     art: 'salt-pavilion',
-    alt: 'A low curved glass pavilion raised on slender columns under a wide sky.',
+    alt: 'A living room with tall sliding doors opening to a terrace by the water.',
     summary: 'A low shoreline pavilion blurs inside and outside under one generous roof.',
     narrative: ['The pavilion hosts dining, a lounge and a spa on one level, with sliding glass walls that open entirely in fair weather.'],
     moves: [
